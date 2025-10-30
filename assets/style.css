@@ -1,0 +1,142 @@
+
+/* ======================================================================================================================
+                                                  BASE GERAL
+=======================================================================================================================*/
+
+p {
+    font-family: Arial, Helvetica, sans-serif;
+}
+h3 {
+    color: #C0392B;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ======================================================================================================================
+                                                  CONTAINERS
+=======================================================================================================================*/
+
+.container {
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    margin: 0;
+    flex-direction: column;
+}
+
+/* ======================================================================================================================
+                                                  TITULOS E SUBTITULOS
+=======================================================================================================================*/
+
+.titulo {
+    padding: 20px 0;
+    text-align: center;
+    line-height: 1.2;
+    font-size: 18px;
+    color: white;
+    background-color: #C0392B;
+    border-radius: 10px;
+}
+.subtitulo {
+    color: #C0392B;
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 0;
+    font-family: 'Pacifico', cursive;
+}
+
+/* ======================================================================================================================
+                                                  BANNER
+=======================================================================================================================*/
+
+.banner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.img {
+    width: 300px;
+    height: auto;
+    display: block;
+    margin: 20px auto 40px auto;
+    border: 7px solid #C0392B;
+}
+
+/* ======================================================================================================================
+                                                  CONTEÚDO
+=======================================================================================================================*/
+
+.conteudo {
+    text-align: center;
+}
+.frase {
+    padding: 20px 0;
+    background-color: #C0392B;
+    border-radius: 10px;
+}
+.frase h3 {
+    color: white;
+}
+
+/* ======================================================================================================================
+                                                  BIOGRAFIA
+=======================================================================================================================*/
+
+.biografia {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    width: 700px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 50px auto;
+}
+.conquistas {
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    width: auto;
+    max-width: 700px;
+    padding: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 35px auto 0 auto;
+    background-color: rgb(182, 180, 180);
+    border-radius: 10px;
+}
+.legado {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    width: 700px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 50px auto;
+}
+
+/* ======================================================================================================================
+                                                  RODAPÉ
+=======================================================================================================================*/
+
+.rodape {
+    height: 110px;
+    color: white;
+    background-color: #C0392B;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    padding: 20px;
+    border-radius: 10px;
+}
+.rodape h3 {
+    font-size: 15px;
+    color: white;
+}
+.rodape a {
+    color: white;
+    font-size: 12px;
+}
